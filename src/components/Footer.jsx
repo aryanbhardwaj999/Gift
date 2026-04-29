@@ -39,7 +39,7 @@ const Footer = () => {
           <div className="footer-section">
             <h3 className="footer-title">Contact</h3>
             <ul className="footer-contact">
-              <li>📧 aryanbhardwaj2141@gmail.com</li>
+              <li>📧 aryan@gmail.com</li>
               <li>📞 +91-1234567890</li>
               <li>📍 Jaipur, Rajasthan, India</li>
             </ul>
